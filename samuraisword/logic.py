@@ -6,7 +6,11 @@ def deal(players):
     if len(players) not in TABLE or len(set(players)) != len(players):
         raise ValueError('Se necesitan entre 3 y 8 jugadores distintos.')
     rng = SystemRandom()
-    roles = [role for role,n in zip(('Samurái','Ninja','Ronin'), TABLE[len(players)]) for _ in range(n)]
+    a,b,c = TABLE[len(players)]
+    samurai = {1:[3], 2:[1,3], 3:[1,2,3]}[a]
+    ninja = rng.sample([1,2,3], b)
+    ronin = list(range(1,c+1))
+    roles = [f'{role} ' + '⭐' * stars for role, counts in (('Samurái',samurai),('Ninja',ninja),('Ronin',ronin)) for stars in counts]
     rng.shuffle(roles)
     order = list(players)
     rng.shuffle(order)
