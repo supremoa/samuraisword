@@ -1,1 +1,1 @@
-{"name":"SamuraiSword","short":"Cadena secreta de Samurai Sword","description":"Sala de 3 a 8 jugadores, roles privados y cadena circular.","requirements":[],"install_msg":"Usa /samurai para abrir la sala.","min_bot_version":"3.5.0"}
+{"name":"SamuraiSword","short":"Cadena secreta de Samurai Sword","description":"Sala de 3 a 8 jugadores, roles efímeros y cadena circular.","requirements":[],"install_msg":"Usa /samurai para abrir la sala.","min_bot_version":"3.5.0"}

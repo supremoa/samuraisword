@@ -10,4 +10,4 @@ def deal(players):
     rng.shuffle(roles)
     order = list(players)
     rng.shuffle(order)
-    return dict(roles=dict(zip(players,roles)), chain=dict(zip(order,order[1:]+order[:1])), first=rng.choice(players), delivered=[], state='sending')
+    return dict(roles=dict(zip(players,roles)), chain=dict(zip(order,order[1:]+order[:1])), first=rng.choice(players), state='active')
